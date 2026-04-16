@@ -1,0 +1,85 @@
+body{
+    background-color: rgb(9, 9, 50);
+    
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-gap: 30px;
+    text-align: center;
+
+}
+
+.img{
+    width: 200px;
+    height: 200px;
+}
+.box1{
+    background-color: rgb(58, 67, 75);
+    border-radius: 10%;
+    background-size: 150px 150px;
+    transition: transform 0.3s ease;
+}
+.box2{ 
+    background-color: rgb(247, 205, 143);
+    border-radius: 10%;
+    transition: transform 0.3s ease;
+}
+.box3{
+    background-color: rgb(113, 166, 212);
+    border-radius: 10%;
+    transition: transform 0.3s ease;
+}
+.box4{
+    background-color: rgb(38, 73, 104);
+    border-radius: 10%;
+    transition: transform 0.3s ease;
+}
+.box5{
+    background-color: rgb(119, 128, 185);
+    border-radius: 10%;
+    transition: transform 0.3s ease;
+} 
+.box6{
+    background-color: rgb(235, 171, 88);
+    border-radius: 10%;
+    transition: transform 0.3s ease;
+}
+button{
+    color: azure;
+    background-color: black;
+    size: 25px;
+}
+.box1:hover{
+  transform: translate(4px, 0px);
+}
+.box2:hover{
+  transform: translate(4px, 0px);
+}
+.box3:hover{
+  transform: translate(4px, 0px);
+}
+.box4:hover{
+  transform: translate(4px, 0px);
+}
+.box5:hover{
+  transform: translate(4px, 0px);
+}
+.box6:hover{
+  transform: translate(4px, 0px);
+}
+p{
+    font-size: 20px;
+    color: black;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2{
+    color: rgb(24, 24, 82);
+}
+li{
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+}
